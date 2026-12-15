@@ -5,7 +5,10 @@ info:
 
 http:
   method: PUT
-  url: "{{baseUrl}}/decks/6ad827ed1c211157540e762b"
+  url: "{{baseUrl}}/decks/1"
+  headers:
+    - name: Content-Type
+      value: application/json
   body:
     type: json
     data: |-

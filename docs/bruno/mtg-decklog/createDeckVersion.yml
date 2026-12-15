@@ -5,13 +5,15 @@ info:
 
 http:
   method: POST
-  url: "{{baseUrl}}/deck_version"
+  url: "{{baseUrl}}/decks/2/versions"
+  headers:
+    - name: Content-Type
+      value: application/json
   body:
     type: json
     data: |-
       {
-        "deckId": "6aed5ba091286b8f107ab7d9",
-        "version": 2,
+        "version": 3,
         "description": "Primeiro upgrade depois de aprender a jogar"
       }
   auth: inherit
