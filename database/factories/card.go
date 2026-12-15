@@ -8,8 +8,7 @@ import (
 
 var Card = factory.New(func(fake *factory.Faker) models.Card {
 	return models.Card{
-		OracleId:      fake.UUID(),
-		Name:        fake.Words(2),
-		TypeLine: fake.Words(1),
+		OracleID: fake.UUID(),
+		Name:     fake.Words(2),
 	}
 })
